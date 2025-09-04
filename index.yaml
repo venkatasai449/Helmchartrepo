@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  nginxchart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-09-04T14:53:13.4742024+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 662c982ec7a9f728139eab7c9adc1b43d1a59bfbc416980f526f9b45749c95a2
+    name: nginxchart
+    type: application
+    urls:
+    - https://github.com/venkatasai449/Helmchartrepo.git/nginxchart-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-09-04T14:53:13.4700149+05:30"
